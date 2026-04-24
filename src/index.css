@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+}
+
+#root {
+  box-sizing: border-box;
+}
+
+* {
+  font-family: "Manrope", sans-serif;
+}
+
+#mainHeader nav {
+  transition:
+    transform 0.5s ease,
+    opacity 0.5s ease;
+}
+
+#upper-header {
+  transition:
+    transform 0.5s ease,
+    opacity 0.5s ease;
+}
+
+.swiper {
+  padding-bottom: 20px;
+}
+
+.swiper-slide {
+  transition: transform 0.3s ease;
+}
+
+.prev,
+.prev2,
+.next,
+.next2,
+.prev3,
+.next3 {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.prev:hover,
+.prev2:hover,
+.next:hover,
+.next2:hover,
+.prev3:hover,
+.next3:hover {
+  transform: scale(1.1);
+}
+
+.margin {
+  margin-top: -39px;
+}
